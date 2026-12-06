@@ -5,10 +5,10 @@ My Website! Please note that I merged every change directly to keep a long recor
 
 | Views | Unique visitors | Busiest day | Lifetime views |
 | ----: | --------------: | :---------- | -------------: |
-| 0 | 0 | 2026-11-05 (0) | 8 |
+| 0 | 0 | 2026-11-06 (0) | 8 |
 
 ```
-Total views per day, 2026-11-05 to 2026-12-04
+Total views per day, 2026-11-06 to 2026-12-05
 
        5 ┼
        4 ┤
@@ -18,7 +18,7 @@ Total views per day, 2026-11-05 to 2026-12-04
        0 ┼─────────────────────────────
 ```
 
-<sub>Collected daily from the GitHub traffic API &middot; updated 2026-12-04.</sub>
+<sub>Collected daily from the GitHub traffic API &middot; updated 2026-12-05.</sub>
 
 <!-- TRAFFIC:END -->
 
